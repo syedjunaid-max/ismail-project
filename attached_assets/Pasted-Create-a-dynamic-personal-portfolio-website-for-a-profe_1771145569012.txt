@@ -1,0 +1,107 @@
+Create a dynamic personal portfolio website for a professional individual. 
+This website should function as a complete portfolio and project showcase platform suitable for academic or professional presentation.
+
+GENERAL REQUIREMENTS
+- Modern, clean, professional UI
+- Fully responsive (mobile, tablet, desktop)
+- Smooth animations and transitions
+- Light and dark mode toggle
+- Well-structured and readable code
+- Component-based architecture
+
+TECH STACK
+- React (Vite or Next.js)
+- Tailwind CSS for styling
+- JavaScript (ES6+)
+- JSON-based dynamic content
+- Structure prepared for Firebase backend integration
+
+NAVIGATION STRUCTURE
+Home | About | Project | Connect
+
+------------------------------------------------
+
+1. HOME PAGE
+- Hero section with a large profile photograph
+- Name and professional tagline
+- Short introduction text
+- Social media icons (LinkedIn, GitHub, Email)
+- Resume download button
+- Smooth scroll navigation
+- Subtle animation or typing effect
+
+------------------------------------------------
+
+2. ABOUT PAGE
+- Biography/about description
+- Skills section with progress bars
+- Experience or education timeline
+- Clean professional layout
+
+------------------------------------------------
+
+3. PROJECT PAGE (ONLY ONE PROJECT)
+This page must present one main project in detail.
+
+Include:
+- Project title
+- Banner image
+- Problem statement
+- Objectives
+- Features list
+- Technologies used
+- System architecture overview section
+- Image/screenshots gallery
+- GitHub repository link
+- Future improvements section
+
+The layout should look like a professional project documentation page.
+
+------------------------------------------------
+
+4. MULTI-LINGUAL SUPPORT
+- Add language switcher in the navbar
+- Support at least:
+  English (default)
+  Hindi
+  Urdu
+- Store translations in separate JSON files
+- Switching language updates all visible UI text instantly
+
+------------------------------------------------
+
+5. CONNECT PAGE
+Create a contact form containing:
+- Name
+- Email
+- Message
+- Form validation
+- Success confirmation message
+
+Store submitted data in a structured format ready for backend/database integration.
+
+------------------------------------------------
+
+6. EXTRA FEATURES
+- Sticky navbar
+- Scroll-to-top button
+- Footer with social links
+- Smooth page transitions
+- SEO-friendly semantic HTML
+- Reusable components
+
+------------------------------------------------
+
+PROJECT STRUCTURE
+Organize files clearly:
+
+src/
+  components/
+  pages/
+  assets/
+  translations/
+  data/
+
+Keep all text content configurable via JSON so the website is dynamic and easy to update.
+
+Generate clean, maintainable, beginner-friendly code suitable for a professional portfolio project.
