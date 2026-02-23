@@ -13,26 +13,18 @@ const resources = {
       },
       hero: {
         greeting: "Hello, I'm",
-        role: "Full Stack Developer",
-        description: "Building digital experiences with modern technologies. Focused on creating intuitive and performant applications.",
+        role: "Researcher & project Originator - Aquarenew Dynamics project - Innovator of FEPR Systems",
+        description: "Turning sewage wastewater into clean electricity—driving sustainable growth through smart reuse and circular innovation",
+        cta_contact: "Let's Talk",
         cta_resume: "Download Resume",
-        cta_contact: "Let's Talk"
       },
       about: {
-        title: "About Me",
-        subtitle: "Passionate about code and design",
-        bio: "I am a dedicated developer with a passion for building scalable web applications. With expertise in React, Node.js, and modern CSS frameworks, I transform ideas into reality.",
-        skills: "Technical Skills",
-        experience: "Experience"
-      },
-      projects: {
-        title: "Featured Projects",
-        subtitle: "A selection of my recent work",
-        view_project: "View Project"
+        title: "About Aquarenew Dynamics",
+        bio: "In India, millions of liters of untreated waste sewage water are discharged into rivers every day, severely degrading water quality and aquatic life. Major rivers such as the Ganga, Yamuna, and Godavari are increasingly burdened by domestic and industrial effluents. This uncontrolled discharge threatens public health, agriculture, and biodiversity while wasting a potential resource.Coal and nuclear power cause serious environmental and social harm—coal releases greenhouse gases and toxic pollutants that damage air, water, land, and human health, while nuclear power creates long-lasting radioactive waste, carries accident and security risks, and is extremely costly to build and maintain. Both rely on heavy water use, harm ecosystems, and leave behind dangerous residues. The Aquarenew Dynamics Project transforms this sewage flow into opportunity through a four-stage system of filtration, energy generation, purification, and reuse (FEPR). The project aims to protect rivers, generate clean energy, and supply reusable water for daily and industrial needs turning pollution into sustainable progress.",
       },
       contact: {
         title: "Get In Touch",
-        subtitle: "Have a project in mind?",
+        subtitle: "Have a something in mind?",
         name: "Name",
         email: "Email",
         message: "Message",

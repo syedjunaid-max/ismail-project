@@ -1,0 +1,88 @@
+import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
+
+export default function About() {
+  const { t } = useTranslation();
+
+  const gallery = [
+  { src: "/about/jpg1.jpeg", title: "Wastewater Collection" },
+  { src: "/about/jpg2.jpeg", title: "Filtration Process" },
+  { src: "/about/jpg3.jpeg", title: "Clean Water Output" },
+  { src: "/about/jpg4.jpeg", title: "Lab Testing" },
+  { src: "/about/jpg5.jpeg", title: "Field Installation" },
+  { src: "/about/jpg6.jpeg", title: "Field Installation" },
+  { src: "/about/jpg7.jpeg", title: "Field Installation" },
+  { src: "/about/jpg8.jpeg", title: "Field Installation" },
+  { src: "/about/jpg9.jpeg", title: "Field Installation" },
+];
+
+
+  return (
+
+    
+    <div className="pt-32 pb-20 px-6 min-h-screen">
+      <div className="max-w-4xl mx-auto space-y-20">
+        
+        {/* Bio Section */}
+        <motion.section
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center space-y-6"
+        >
+          <h1 className="text-4xl md:text-5xl font-serif font-bold">
+            {t("about.title")}
+          </h1>
+
+          <div className="prose prose-lg dark:prose-invert mx-auto">
+            <p className="text-muted-foreground leading-relaxed">
+              {t("about.bio")}
+            </p>
+          </div>
+        </motion.section>
+
+        {/* About Images */}
+<motion.section
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.6 }}
+  className="grid grid-cols-1 md:grid-cols-3 gap-8"
+>
+  <div className="text-center space-y-3">
+    <img
+      src="/about/jpg1.jpeg"
+      className="rounded-xl shadow-lg mx-auto"
+    />
+    <p className="text-muted-foreground text-sm">
+      Wastewater Collection Phase
+    </p>
+  </div>
+
+  <div className="text-center space-y-3">
+    <img
+      src="/about/jpg2.jpeg"
+      className="rounded-xl shadow-lg mx-auto"
+    />
+    <p className="text-muted-foreground text-sm">
+      Energy Generation Prototype
+    </p>
+  </div>
+
+  <div className="text-center space-y-3">
+    <img
+      src="/about/jpg3.jpeg"
+      className="rounded-xl shadow-lg mx-auto"
+    />
+    <p className="text-muted-foreground text-sm">
+      Purified Water Output
+    </p>
+  </div>
+</motion.section>
+
+
+      </div>
+    </div>
+  );
+}

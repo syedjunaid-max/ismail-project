@@ -62,7 +62,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-semibold text-lg">Email</h3>
-                <p className="text-muted-foreground">hello@janedoe.com</p>
+                <p className="text-muted-foreground">zabiullaismail980@gmail.com</p>
               </div>
             </div>
 
@@ -72,7 +72,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-semibold text-lg">Phone</h3>
-                <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                <p className="text-muted-foreground">+91 8123416724</p>
               </div>
             </div>
 
@@ -82,7 +82,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-semibold text-lg">Location</h3>
-                <p className="text-muted-foreground">San Francisco, CA</p>
+                <p className="text-muted-foreground">Davangere, Karnataka, India</p>
               </div>
             </div>
           </div>

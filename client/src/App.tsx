@@ -11,8 +11,6 @@ import "./lib/i18n";
 // Pages
 import Home from "@/pages/Home";
 import About from "@/pages/About";
-import Projects from "@/pages/Projects";
-import ProjectDetail from "@/pages/ProjectDetail";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
 
@@ -26,8 +24,6 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
-        <Route path="/projects" component={Projects} />
-        <Route path="/project/:id" component={ProjectDetail} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>
